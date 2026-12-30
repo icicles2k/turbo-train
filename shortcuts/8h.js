@@ -1,0 +1,1 @@
+export default (k) => k.muteFor(8);
