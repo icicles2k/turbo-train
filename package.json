@@ -1,0 +1,8 @@
+{
+  "name": "football-utilities",
+  "version": "4.0.0",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": { "discord.js": "^14.29.0", "ioredis": "^6.2.0", "mongodb": "^7.0.0" }
+}
